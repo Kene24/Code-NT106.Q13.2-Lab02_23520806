@@ -1,0 +1,8 @@
+﻿Tên phim: Your name
+   - Phòng chiếu: 1, 2
+   - Số vé bán ra: 2
+   - Số vé tồn: 28
+   - Tỉ lệ vé bán ra: 6.67%
+   - Doanh thu: 400,000đ
+   - Xếp hạng doanh thu: 1
+----------------------------------------
